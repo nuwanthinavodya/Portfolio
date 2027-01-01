@@ -1,4 +1,22 @@
 [
+
+  {
+    "id": "exp-0",
+    "company": "Microweb Global (Pvt) Ltd",
+    "position": "Intern Web Developer",
+    "duration": "Sep 2026 - Present",
+    "location": "Sri Lanka",
+    "description": "Developing and maintaining client websites using WordPress and Elementor, focusing on responsive design, website customization, content management, and improving user experience.",
+    "highlights": [
+      "Developing and updating WordPress websites based on client and project requirements",
+      "Creating and customizing website pages and layouts using Elementor",
+      "Managing website content, images, and other digital assets",
+      "Customizing themes, and website features",
+      "Performing website maintenance, testing, and troubleshooting",
+      "Improving website responsiveness, usability, and visual consistency"
+    ]
+  },
+
   {
     "id": "exp-1",
     "company": "Notch Digital (Pvt) Ltd",

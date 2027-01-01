@@ -48,6 +48,76 @@
   },
 
   {
+    "id": "proj-ric",
+    "title": "RIC (Royal Institute of Colombo)",
+    "description": "An educational institution website showcasing academic programmes, higher education opportunities, admissions, and student resources. The website provides a user-friendly platform for prospective students to explore educational opportunities and institutional services.",
+    "image": "/images/RIC.png",
+    "technologies": [
+      "WordPress",
+      "Elementor",
+      "HTML",
+      "CSS"
+    ],
+    "features": [
+      "Academic programme and course information",
+      "Admissions and student information sections",
+      "Responsive website layouts",
+      "Website content and page management"
+    ],
+  
+    "demo": "https://ric.lk",
+    "category": "WordPress / Educational Website",
+    "featured": false
+  },
+  {
+    "id": "proj-finwix",
+    "title": "Finwix Consultancy",
+    "description": "A professional financial consultancy and outsourcing website providing accounting, taxation, and financial support services to UK-based accountants and businesses. The website presents the company's services and helps visitors explore its professional solutions.",
+    "image": "/images/FinwixConsultency.png",
+    "technologies": [
+      "WordPress",
+      "Elementor",
+      "HTML",
+      "CSS"
+    ],
+    "features": [
+      "Corporate taxation and self-assessment service pages",
+      "Professional service content management",
+      "Contact forms and WhatsApp integration",
+      "Responsive layouts and UI improvements",
+      "Website branding and SEO-related updates"
+    ],
+  
+    "demo": "https://finwixconsultancy.com",
+    "category": "WordPress / Business Website",
+    "featured": false
+  },
+  {
+    "id": "proj-lankafix",
+    "title": "LankaFix",
+    "description": "A business website showcasing printer sales, computer accessories, printer servicing, and computer repair solutions in Sri Lanka. The website helps customers explore products and services and find suitable technical support.",
+    "image": "/images/Lankafix.png",
+    "technologies": [
+      "WordPress",
+      "Elementor",
+      "WooCommerce",
+      "HTML",
+      "CSS"
+    ],
+    "features": [
+      "Printer and computer accessory product information",
+      "Printer servicing and repair service sections",
+      "Responsive website design",
+      "Website content and layout management",
+      "Business information and customer contact sections"
+    ],
+  
+    "demo": "https://lankafix.microwebstudios.com",
+    "category": "WordPress / Business Website",
+    "featured": false
+  },
+
+  {
     "id": "proj-3",
     "title": "Foresight",
     "description": "A mobile application designed to identify and map forest features and paths. The app focuses on providing an intuitive navigation experience while helping users explore and understand forest environments.",
